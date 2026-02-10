@@ -1,0 +1,5 @@
+minimumReleaseAge: 1000 # 2 days 2880
+
+packages:
+  - 'apps/*'
+  - 'packages/*'
